@@ -1,13 +1,13 @@
 {
- "key": "1e4f0610",
+ "key": "a9bff7f3",
  "stars": 12,
- "contributions": 342,
+ "contributions": 343,
  "repos": 30,
- "followers": 93,
+ "followers": 94,
  "languages": [
   [
    "Rust",
-   781493
+   794572
   ],
   [
    "HTML",
@@ -30,8 +30,8 @@
    7570
   ],
   [
-   "Python",
-   5284
+   "C",
+   6007
   ]
  ],
  "days": [
@@ -67,7 +67,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 3,
     "day": 21,
     "today": false
    }
@@ -84,7 +84,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 1,
     "day": 24,
     "today": false
    },
@@ -136,15 +136,19 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 4,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 3,
+    "day": 5,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 6,
   "longest": 9
  },
  "pins": [
@@ -254,10 +258,10 @@
   {
    "name": "minish",
    "url": "https://github.com/madebyanto/minish",
-   "text": "Minimal shell for Rinux",
+   "text": "A  very minimal C shell for Rinux",
    "fork": false,
    "stars": 0,
-   "language": "Rust",
+   "language": "C",
    "topics": []
   },
   {
