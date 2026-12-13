@@ -1,13 +1,13 @@
 {
- "key": "2acfac15",
+ "key": "7604efee",
  "stars": 12,
- "contributions": 365,
- "repos": 30,
- "followers": 91,
+ "contributions": 372,
+ "repos": 31,
+ "followers": 90,
  "languages": [
   [
    "Rust",
-   1169725
+   1248871
   ],
   [
    "HTML",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 2,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -141,10 +104,23 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 10,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -254,6 +230,15 @@
     "config",
     "github-config"
    ]
+  },
+  {
+   "name": "RustCord",
+   "url": "https://github.com/madebyanto/RustCord",
+   "text": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
   },
   {
    "name": "minish",
