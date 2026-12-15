@@ -1,9 +1,9 @@
 {
- "key": "c8964874",
+ "key": "fc4dee5f",
  "stars": 12,
  "contributions": 379,
  "repos": 31,
- "followers": 90,
+ "followers": 89,
  "languages": [
   [
    "Rust",
@@ -118,9 +118,13 @@
    {
     "c": 1,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
