@@ -1,8 +1,8 @@
 {
- "key": "72792f6b",
+ "key": "3f5ac316",
  "stars": 12,
- "contributions": 439,
- "repos": 32,
+ "contributions": 442,
+ "repos": 33,
  "followers": 96,
  "languages": [
   [
@@ -10,12 +10,12 @@
    1359930
   ],
   [
-   "HTML",
-   585446
+   "Kotlin",
+   714061
   ],
   [
-   "Kotlin",
-   293441
+   "HTML",
+   585446
   ],
   [
    "JavaScript",
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 13
  },
  "pins": [
@@ -234,6 +238,15 @@
     "config",
     "github-config"
    ]
+  },
+  {
+   "name": "verse-android-app",
+   "url": "https://github.com/madebyanto/verse-android-app",
+   "text": "App Android di AuraVerse",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
   },
   {
    "name": "AndroidForge",
